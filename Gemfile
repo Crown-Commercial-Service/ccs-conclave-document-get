@@ -3,14 +3,14 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby '3.3.3'
 
-# Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
+# Bundle edge Rails instead: gem 'rails', '>= 8.0.5.2', github: 'rails/rails'
 
 gem 'rails'
 
 # Use postgresql as the database for Active Record
 gem 'pg'
 # Use Puma as the app server
-gem 'puma'
+gem 'puma', '>= 7.2.1'
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
 # gem 'jbuilder', '~> 2.7'
 # Use Redis adapter to run Action Cable in production
@@ -25,19 +25,19 @@ gem 'puma'
 gem 'aws-sdk-ssm'
 
 # Reduces boot times through caching; required in config/boot.rb
-gem 'bootsnap', require: false
+gem 'bootsnap', '>= 1.18.5', require: false
 
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin AJAX possible
-gem 'rack-cors'
+gem 'rack-cors', '>= 3.0.0'
 
 # File uploader
-gem 'carrierwave'
+gem 'carrierwave', '>= 3.1.3'
 
 # for S3 storage of files
-gem 'carrierwave-aws'
+gem 'carrierwave-aws', '>= 1.6.1'
 
 # Helps you manage translations
-gem 'i18n-tasks'
+gem 'i18n-tasks', '>= 1.0.15'
 
 # Exception tracking
 gem 'rollbar'
@@ -46,14 +46,14 @@ gem 'rollbar'
 gem 'vault'
 
 # static code analyzer
-gem 'rubocop', require: false
-gem 'rubocop-rails', require: false
+gem 'rubocop', '>= 1.72.0', require: false
+gem 'rubocop-rails', '>= 2.30.0', require: false
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   gem 'byebug', platforms: %i[mri mingw x64_mingw]
   # Rspec
-  gem 'rspec-rails'
+  gem 'rspec-rails', '>= 8.0.0'
 end
 
 group :development do
@@ -64,14 +64,14 @@ group :development do
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
-gem 'tzinfo-data', platforms: %i[mingw mswin x64_mingw jruby ruby]
+gem 'tzinfo-data', '>= 1.2025.2', platforms: %i[mingw mswin x64_mingw jruby ruby]
 
 group :test do
-  gem 'factory_bot_rails'
-  gem 'shoulda-matchers'
-  gem 'faker'
+  gem 'factory_bot_rails', '>= 6.5.0'
+  gem 'shoulda-matchers', '>= 6.5.0'
+  gem 'faker', '>= 3.5.2'
   gem 'database_cleaner'
-  gem 'webmock'
+  gem 'webmock', '>= 3.25.1'
   gem 'simplecov', require: false
   gem 'climate_control'
 end
