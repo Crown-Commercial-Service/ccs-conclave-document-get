@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '3.3.3'
+ruby '3.4.13'
 
 # Bundle edge Rails instead: gem 'rails', '>= 8.0.5.2', github: 'rails/rails'
 

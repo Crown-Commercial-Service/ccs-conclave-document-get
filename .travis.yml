@@ -1,7 +1,7 @@
 dist: jammy
 language: ruby
 rvm:
-- 3.3.3
+- 3.4.13
 services:
 - postgresql
 addons:
