@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/ruby:3.3.3-alpine AS base
+FROM public.ecr.aws/docker/library/ruby:3.4.13-alpine AS base
 WORKDIR /app
 RUN apk --no-cache add build-base libpq-dev
 COPY Gemfile Gemfile.lock ./
