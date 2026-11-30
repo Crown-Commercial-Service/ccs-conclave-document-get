@@ -28,10 +28,10 @@ This is a Ruby on Rails application that takes a document_id and retrieves the D
 `echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`
 `source ~/.bash_profile`
 
-##### 3. Build ruby 3.3.3 with rbenv
+##### 3. Build ruby 3.4.13 with rbenv
 
-`rbenv install 3.3.3`
-`rbenv global 3.3.3`
+`rbenv install 3.4.13`
+`rbenv global 3.4.13`
 
 ##### 4. Install rails X.X.X
 `gem install rails -v X.X.X`
